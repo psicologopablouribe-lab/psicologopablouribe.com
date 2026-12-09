@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "pablo-visit-counter",
+  "main": "counter-worker.js",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "psicologopablouribe.com/api/visitas*",
+      "zone_name": "psicologopablouribe.com"
+    },
+    {
+      "pattern": "www.psicologopablouribe.com/api/visitas*",
+      "zone_name": "psicologopablouribe.com"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "VISIT_COUNTER",
+        "class_name": "VisitCounter"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["VisitCounter"]
+    }
+  ]
+}

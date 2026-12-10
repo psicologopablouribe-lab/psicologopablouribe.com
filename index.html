@@ -7,7 +7,6 @@
 <meta name="description" content="Atención a clientes, capacitaciones y certificados psicológicos para guardias, tratamientos y más.">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://unpkg.com/lucide@latest"></script>
-<script src="site-visit-counter.js" defer></script>
 <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <style>
@@ -161,11 +160,6 @@
   <div class="relative z-20 max-w-[1440px] mx-auto w-full px-5 sm:px-8 lg:px-12 pb-12 sm:pb-24 lg:pb-28 mt-[18vh] sm:mt-auto lg:pr-[42%]">
     <div class="mb-3 flex flex-col items-start gap-3 lg:mb-2">
       <p class="text-[18px] sm:text-[24px] font-medium text-gray-900 tracking-wide leading-tight">Pablo Uribe Bissotto · Psicólogo Clínico</p>
-      <div class="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white/80 px-3 py-2 text-[12px] text-gray-700 shadow-sm" aria-label="Contador global de visitas al sitio">
-        <i data-lucide="eye" class="h-4 w-4 text-[#F26522]" aria-hidden="true"></i>
-        <span>Visitas al sitio</span>
-        <strong id="visit-count" class="font-semibold text-gray-900" aria-live="polite">Cargando...</strong>
-      </div>
       <img src="foto%20pablo.png" alt="" class="hero-portrait h-[184px] w-[138px] shrink-0 self-center object-contain object-bottom lg:hidden" />
     </div>
     <div class="agenda-frame mt-8 sm:mt-10 max-w-[560px]">
@@ -286,8 +280,33 @@
   </div>
 </section>
 
-<footer class="text-center text-[12px] text-gray-400 py-10 bg-[#F5F5F5]">
-  © 2026 Pablo Uribe Bissotto — Psicólogo Clínico. Todos los derechos reservados.
+<!-- ============ YOUTUBE ============ -->
+<section id="youtube" class="bg-white py-16 sm:py-20 lg:py-28">
+  <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+    <div class="mb-8 sm:mb-10">
+      <p class="text-[12px] sm:text-[13px] uppercase tracking-[0.18em] text-gray-500 mb-3">Mi canal de YouTube</p>
+      <h2 class="font-medium leading-[1.08] tracking-[-0.03em] text-gray-900" style="font-size:clamp(2rem,5.5vw,3.8rem)">Videos para acompañarte.</h2>
+    </div>
+    <div class="max-w-4xl overflow-hidden rounded-2xl bg-black shadow-sm">
+      <iframe
+        class="aspect-video w-full"
+        src="https://www.youtube-nocookie.com/embed/videoseries?list=UU1kPvMRMyoqzMd6PhFdH9Aw"
+        title="Videos de Pablo Uribe Bissotto en YouTube"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="flex flex-col sm:flex-row items-center justify-between gap-4 text-[12px] text-gray-400 px-5 sm:px-8 lg:px-12 py-10 bg-[#F5F5F5]">
+  <span>© 2026 Pablo Uribe Bissotto — Psicólogo Clínico. Todos los derechos reservados.</span>
+  <a href="https://www.youtube.com/@psicologopablouribe" target="_blank" rel="noopener noreferrer" aria-label="Visitar canal de YouTube" class="inline-flex items-center gap-2 text-gray-700 hover:text-[#F26522] transition-colors">
+    <i data-lucide="youtube" class="w-5 h-5"></i>
+    <span>YouTube</span>
+  </a>
 </footer>
 
 <script>
